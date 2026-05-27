@@ -1,0 +1,23 @@
+{
+  "name": "global-xi-friends",
+  "version": "5.0.0",
+  "private": true,
+  "description": "World Cup 2026 fantasy friends app — Vite, PWA, mercato, duels, end-of-day API sync",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:frontend": "vite --host 0.0.0.0",
+    "dev:api": "node server.js",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "start": "node server.js",
+    "test": "node tests/smoke-e2e.js",
+    "check": "node --check server.js && node --check src/main.js && node --check public/sw.js && node --check scripts/dev.js"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "devDependencies": {
+    "vite": "^8.0.14"
+  }
+}
